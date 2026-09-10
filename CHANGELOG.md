@@ -2,6 +2,12 @@
 
 English | [中文](./CHANGELOG.zh.md)
 
+## 0.0.9 - 2026-09-10
+
+### Fixed (usage-monitor)
+- Restored subscription usage parsing after Amp renamed the `amp usage` heading from `Subscription` to `Tier`.
+- Retained compatibility with the previous `Subscription` heading.
+
 ## 0.0.8 - 2026-08-18
 
 ### Changed (usage-monitor)

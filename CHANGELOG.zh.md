@@ -2,6 +2,12 @@
 
 [English](./CHANGELOG.md) | 中文
 
+## 0.0.9 - 2026-09-10
+
+### 修复 (usage-monitor)
+- 适配 Amp 将 `amp usage` 标题从 `Subscription` 更名为 `Tier` 后的订阅额度解析。
+- 保留对原有 `Subscription` 标题的兼容。
+
 ## 0.0.8 - 2026-08-18
 
 ### 更改 (usage-monitor)
