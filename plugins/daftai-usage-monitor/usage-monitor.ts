@@ -66,11 +66,12 @@ export default function (amp: PluginAPI) {
 
       const plainOutput = output.replaceAll('**', '')
 
-      // 新订阅格式: "Amp Megawatt Subscription: agent usage $19.59 of $20 remaining (98%), orb usage ... (100%)"
+      // 新订阅格式: "Amp Megawatt Tier: agent usage $19.59 of $20 remaining (98%), orb usage ... (100%)"
+      // 兼容订阅格式: "Amp Megawatt Subscription: agent usage ..."
       // 旧订阅格式: "Amp Megawatt Subscription: 95% other usage and 100% orb usage remaining"
       // 免费格式: "Amp Free: 57% remaining today (resets daily) - https://..."
       // 旧格式: "Amp Free: $0.57/$1.00 remaining"
-      const subscriptionMatch = plainOutput.match(/Amp\s+(.+?)\s+Subscription:/i)
+      const subscriptionMatch = plainOutput.match(/Amp\s+(.+?)\s+(?:Subscription|Tier):/i)
       const subscriptionUsageMatch = plainOutput.match(
         /agent usage[^\r\n]*?\((\d+)%\),?\s*orb usage[^\r\n]*?\((\d+)%\)/i,
       )
